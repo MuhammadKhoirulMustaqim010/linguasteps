@@ -1,0 +1,151 @@
+[
+  {
+    "title": "Subject-Verb Agreement",
+    "summary": {
+      "id": "Tentukan subjek inti sebelum memilih kata kerja. Dalam “The teacher, along with the students, is here”, frasa along with the students hanya memberi informasi tambahan.",
+      "en": "Find the head of the subject first. In “The teacher, along with the students, is here”, the extra phrase does not affect agreement."
+    },
+    "questions": [
+      {
+        "prompt": "The lecturer currently ___ two classes every Monday.",
+        "choices": ["teach", "teaches", "taught", "teaching"],
+        "answer": 1,
+        "reason": {
+          "id": "The lecturer tunggal. Currently menegaskan kebiasaan saat ini, jadi gunakan teaches.",
+          "en": "The lecturer is singular. Currently signals a present routine, so use teaches."
+        }
+      },
+      {
+        "prompt": "Everyone in these groups ___ a notebook.",
+        "choices": ["have", "has", "having", "are having"],
+        "answer": 1,
+        "reason": {
+          "id": "Everyone secara gramatikal tunggal, sehingga memakai has.",
+          "en": "Everyone is grammatically singular and takes has."
+        }
+      },
+      {
+        "prompt": "Neither the teacher nor the students ___ ready right now.",
+        "choices": ["is", "was", "are", "being"],
+        "answer": 2,
+        "reason": {
+          "id": "Students adalah subjek terdekat dengan kata kerja dan berbentuk jamak.",
+          "en": "The closest subject, students, is plural."
+        }
+      }
+    ]
+  },
+  {
+    "title": "Mixed Tenses",
+    "summary": {
+      "id": "Every Monday menunjukkan pengulangan. Perhatikan kapan kebiasaan berlangsung. Saat ini, gunakan teaches. Semester lalu, gunakan taught.",
+      "en": "Every Monday signals repetition. Use teaches for a current routine and taught for a routine last semester."
+    },
+    "questions": [
+      {
+        "prompt": "We ___ here since 2020 and still live here today.",
+        "choices": ["lived", "live", "have lived", "had lived"],
+        "answer": 2,
+        "reason": {
+          "id": "Keadaan berlanjut sampai sekarang. Gunakan have + V3.",
+          "en": "The situation continues into the present. Use have + past participle."
+        }
+      },
+      {
+        "prompt": "Last semester, the lecturer ___ every Monday.",
+        "choices": ["teaches", "taught", "teach", "has taught"],
+        "answer": 1,
+        "reason": {
+          "id": "Last semester menunjukkan periode yang sudah selesai.",
+          "en": "Last semester is a finished time period."
+        }
+      },
+      {
+        "prompt": "By the time we arrived yesterday, the film ___ already started.",
+        "choices": ["has", "is", "had", "was"],
+        "answer": 2,
+        "reason": {
+          "id": "Film mulai sebelum kami tiba. Gunakan had + V3.",
+          "en": "The film started before we arrived. Use had + past participle."
+        }
+      }
+    ]
+  },
+  {
+    "title": "Adjectives & Adverbs",
+    "summary": {
+      "id": "Adjective menjelaskan kata benda. Adverb dapat menjelaskan cara melakukan sesuatu. Bandingkan “a careful driver” dengan “drives carefully”.",
+      "en": "An adjective describes a noun. An adverb can describe how something is done. Compare “a careful driver” with “drives carefully”."
+    },
+    "questions": [
+      {
+        "prompt": "The team worked ___ to finish the report.",
+        "choices": ["careful", "carefully", "care", "carefulness"],
+        "answer": 1,
+        "reason": {
+          "id": "Carefully menerangkan cara tim bekerja.",
+          "en": "Carefully describes how the team worked."
+        }
+      },
+      {
+        "prompt": "The results seem ___.",
+        "choices": ["reliable", "reliably", "reliability", "rely"],
+        "answer": 0,
+        "reason": {
+          "id": "Seem diikuti kata sifat yang menjelaskan hasilnya.",
+          "en": "The linking verb seem takes an adjective here."
+        }
+      },
+      {
+        "prompt": "She explained the process ___.",
+        "choices": ["clear", "clearness", "clearly", "clarity"],
+        "answer": 2,
+        "reason": {
+          "id": "Clearly menerangkan kata kerja explained.",
+          "en": "Clearly modifies explained."
+        }
+      }
+    ]
+  },
+  {
+    "title": "Everyday Expressions",
+    "summary": {
+      "id": "Pelajari frasa sebagai satu kesatuan. “Put off” berarti menunda, seperti dalam “Can we put off the meeting?”",
+      "en": "Learn expressions as units. “Put off” means postpone, as in “Can we put off the meeting?”"
+    },
+    "questions": [
+      {
+        "prompt": "“Could we put off the meeting?” What does the speaker want to do?",
+        "choices": ["Cancel it", "Postpone it", "Start early", "End it"],
+        "answer": 1,
+        "reason": {
+          "id": "Put off berarti menunda.",
+          "en": "Put off means postpone."
+        }
+      },
+      {
+        "prompt": "“I’m running out of time.” The speaker ___.",
+        "choices": [
+          "has little time left",
+          "is jogging",
+          "has finished",
+          "is early"
+        ],
+        "answer": 0,
+        "reason": {
+          "id": "Running out of time berarti waktu hampir habis.",
+          "en": "Time is nearly up."
+        }
+      },
+      {
+        "prompt": "“I’ll give you a hand.” The speaker offers to ___.",
+        "choices": ["wave", "leave", "help", "wait"],
+        "answer": 2,
+        "reason": {
+          "id": "Give someone a hand berarti membantu.",
+          "en": "To give someone a hand means to help."
+        }
+      }
+    ]
+  }
+]
